@@ -83,6 +83,12 @@ export type Highlight = {
 // Newest first. Keep 3–6 items; older ones can be removed.
 export const highlights: Highlight[] = [
   {
+    date: 'Dec 2026',
+    title: 'Accepted at AAAI-27 workshop (NeSy-FM)',
+    detail: '“Does a Text-Only Reasoner Know When to Look Again? Evidence and Selection in Image–Caption Matching”, with Tanel Tammet and Meelis Kull.',
+    href: 'https://openreview.net/forum?id=cYwhVjPmFW',
+  },
+  {
     date: 'Jan 2027',
     title: 'Global Young Scientists Summit (GYSS) 2027, Singapore',
     detail: 'Selected participant at the National Research Foundation’s summit with Nobel, Fields, Turing and Millennium Technology Prize laureates.',
